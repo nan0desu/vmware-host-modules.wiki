@@ -1,0 +1,3 @@
+||Kernel|Distro|VMw|Report|
+||------+------+---+---|
+|✅|6.9.7-100.fc39.x86_64|Fedora 39 Workstation|17.5.1 build-23298084|[[https://github.com/mkubecek/vmware-host-modules/pull/252#issuecomment-2219642990]]|
