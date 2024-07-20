@@ -1,4 +1,6 @@
 ||Kernel|Distro|VMw|Report|
 ||------+------+---+---|
 |✅|6.9.7-100.fc39.x86_64|Fedora 39 Workstation|17.5.1 build-23298084|[[https://github.com/mkubecek/vmware-host-modules/pull/252#issuecomment-2219642990]]|
-|✅|6.9.7-1-default|openSUSE Tumbleweed|17.5.2-23775571|by myself|
+|✅|6.9.7-1-default|openSUSE Tumbleweed|17.5.2-23775571||
+|✅|6.10||17.5.2|[[https://github.com/mkubecek/vmware-host-modules/pull/252#issuecomment-2234773632]]|
+|✅|6.9.9-1-liquorix-amd64|Debian Sid|17.5.2-23775571|Win11 guest, graphics and network works|
