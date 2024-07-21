@@ -3,7 +3,7 @@ Hi. This is fork of @mkubecek vmware-host-modules, created with the goal of runn
 
 Getting sources(6.9.7+ kernels):
 ```sh
-git clone -b tmp/workstation-17.5.2-k6.9-sharishth https://github.com/nan0desu/vmware-host-modules.git 
+git clone -b workstation-17.5.2-k6.9+ https://github.com/nan0desu/vmware-host-modules.git 
 cd vmware-host-modules
 ```
 
